@@ -14,7 +14,7 @@ function App() {
 
   // Get jobs from backend
   useEffect(() => {
-    fetch("http://localhost:5000/jobs")
+    fetch("https://job-board-backend.onrender.com/jobs")
       .then((response) => response.json())
       .then((data) => {
         console.log("Backend Data:", data);
@@ -26,7 +26,7 @@ function App() {
 
   // Add new job
   const addJob = (newJob) => {
-    fetch("http://localhost:5000/jobs", {
+    fetch("https://job-board-backend.onrender.com/jobs", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
